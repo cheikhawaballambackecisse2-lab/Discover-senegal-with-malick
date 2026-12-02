@@ -52,25 +52,25 @@
           <p class="eyebrow">Explorez nos régions</p>
           <h2>Des destinations<br>qui racontent une histoire.</h2>
         </div>
-        <p>Quelques idées pour commencer votre aventure. Les itinéraires peuvent être adaptés selon vos envies et votre durée de séjour.</p>
+        <p>Choisissez une destination pour découvrir son album photo et préparer votre prochaine visite.</p>
       </div>
       <div class="destination-grid">
-        <article class="destination-card card-dakar">
-          <div class="card-art"><span>Dakar & la côte</span></div>
-          <div class="card-body"><h3>Dakar & la côte</h3><p>Vie urbaine, marchés, plages, art et énergie de la capitale.</p></div>
-        </article>
-        <article class="destination-card card-goree">
-          <div class="card-art"><span>Île de Gorée</span></div>
-          <div class="card-body"><h3>Île de Gorée</h3><p>Histoire, patrimoine, ruelles colorées et atmosphère insulaire.</p></div>
-        </article>
-        <article class="destination-card card-lac">
-          <div class="card-art"><span>Lac Rose & nature</span></div>
-          <div class="card-body"><h3>Lac Rose & nature</h3><p>Une escapade entre paysages, villages et découverte locale.</p></div>
-        </article>
-        <article class="destination-card card-south">
-          <div class="card-art"><span>Casamance</span></div>
-          <div class="card-body"><h3>Casamance</h3><p>Rivières, bolongs, végétation généreuse et traditions du sud.</p></div>
-        </article>
+        <button class="destination-card card-dakar" type="button" data-place="dakar" aria-label="Ouvrir l'album Dakar">
+          <span class="card-art"><span>Dakar & la côte</span></span>
+          <span class="card-body"><strong>Dakar & la côte</strong><span>Vie urbaine, marchés, plages, art et énergie de la capitale.</span><span class="album-link">Voir l'album <b>→</b></span></span>
+        </button>
+        <button class="destination-card card-goree" type="button" data-place="goree" aria-label="Ouvrir l'album Île de Gorée">
+          <span class="card-art"><span>Île de Gorée</span></span>
+          <span class="card-body"><strong>Île de Gorée</strong><span>Histoire, patrimoine, ruelles colorées et atmosphère insulaire.</span><span class="album-link">Voir l'album <b>→</b></span></span>
+        </button>
+        <button class="destination-card card-lac" type="button" data-place="lac" aria-label="Ouvrir l'album Lac Rose">
+          <span class="card-art"><span>Lac Rose & nature</span></span>
+          <span class="card-body"><strong>Lac Rose & nature</strong><span>Une escapade entre paysages, villages et découverte locale.</span><span class="album-link">Voir l'album <b>→</b></span></span>
+        </button>
+        <button class="destination-card card-south" type="button" data-place="casamance" aria-label="Ouvrir l'album Casamance">
+          <span class="card-art"><span>Casamance</span></span>
+          <span class="card-body"><strong>Casamance</strong><span>Rivières, bolongs, végétation généreuse et traditions du sud.</span><span class="album-link">Voir l'album <b>→</b></span></span>
+        </button>
       </div>
     </section>
 
@@ -100,6 +100,7 @@
       <h2>Prêt à découvrir<br>le Sénégal ?</h2>
       <p>Parlez-moi de vos envies. Nous pouvons préparer une excursion ou un circuit adapté à votre séjour.</p>
       <a class="button button-dark" href="https://wa.me/221778381368?text=Bonjour%20Malick%2C%20je%20souhaite%20organiser%20une%20visite%20au%20S%C3%A9n%C3%A9gal." target="_blank" rel="noopener">Contact WhatsApp</a>
+    </section>
   </main>
 
   <footer class="footer">
@@ -107,6 +108,25 @@
     <p>Explore Senegal. Experience Teranga.</p>
     <small>© <span id="year"></span> Discover Senegal with Malick. Tous droits réservés.</small>
   </footer>
+
+  <div class="album-modal" id="albumModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="albumTitle">
+    <div class="album-panel">
+      <div class="album-header">
+        <div><p class="eyebrow">Galerie photos</p><h2 id="albumTitle">Album</h2></div>
+        <button class="album-close" type="button" aria-label="Fermer l'album">×</button>
+      </div>
+      <p class="album-description" id="albumDescription"></p>
+      <div class="album-gallery" id="albumGallery"></div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button class="lightbox-close" type="button" aria-label="Fermer la photo">×</button>
+    <button class="lightbox-prev" type="button" aria-label="Photo précédente">‹</button>
+    <img id="lightboxImage" src="" alt="">
+    <button class="lightbox-next" type="button" aria-label="Photo suivante">›</button>
+    <p id="lightboxCaption"></p>
+  </div>
   <script src="script.js"></script>
 </body>
 </html>
